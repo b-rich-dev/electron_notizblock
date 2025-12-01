@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="device-width">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notizblock</title>
+
+    <script src="./scripts/templates.js"></script>
+    <script src="./script.js"></script>
+
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./styles/standard.css">
+    <link rel="stylesheet" href="./styles/assets.css">
+    <link rel="stylesheet" href="./styles/font.css">
+</head>
+
+<body onload="init()">
+    <main>
+        <div id="toast">Bitte beide Felder ausfüllen!</div>
+        <div class="top">
+            <h1>Notizblock</h1>
+            <input id="title_input" type="text" placeholder="Titel">
+            <input id="note_input" type="text" placeholder="Aufgabe">
+            <button onclick="saveData()" class="save_button">Speichern</button>
+        </div>
+        <h2>Notizen</h2>
+        <div id="content"></div>
+        <br>
+        <button onclick="toggleDone()">Erledigt</button>
+        <br>
+        <button onclick="toggleTrash()">Papierkorb</button>
+        <div id="resp_done" class="resp_done_box resp_done_closed">
+            <h2>Erledigt</h2>
+            <div id="done_content"></div>
+        </div>
+        <div id="resp_trash" class="resp_trash_box resp_trash_closed">
+            <h2>Papierkorb</h2>
+            <div id="trash_content"></div>
+        </div>
+    </main>
+</body>
+
+</html>
